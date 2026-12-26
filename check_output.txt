@@ -1,0 +1,21 @@
+65535 mediants, 5167 positive nodes including endpoints.
+Band separation, ancestral closure and strict worst-case ordering passed.
+Both rays certified for odd denominators 3 through 67 with delta=2^-100.
+Smallest lower bound on the pinned difference: 873770215/215329697930704696922622920373715788737975201166894239930384384
+Lower test correctly inconclusive at 69, beyond its certified range.
+n  direction   pinned difference    ratio to leading term
+3 -1 1.6465719605e-32 1.0
+3 1 1.6465719605e-32 1.0
+5 -1 2.4553031181e-33 1.0
+5 1 2.4553031181e-33 1.0
+9 -1 8.5465254275e-35 1.0
+9 1 8.5465254275e-35 1.0
+17 -1 1.7693907812e-37 1.0
+17 1 1.7693907812e-37 1.0
+33 -1 1.3912872076e-42 1.0
+33 1 1.3912872076e-42 1.0
+51 -1 3.4343900056e-48 1.0
+51 1 3.4343900056e-48 1.0
+67 -1 3.9890899792e-53 1.0
+67 1 3.9890899792e-53 1.0
+160 periodic Hessian index and monodromy determinant checks passed.
